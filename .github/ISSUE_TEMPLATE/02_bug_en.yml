@@ -13,7 +13,7 @@ body:
     attributes:
       label: Before I submit
       options:
-        - label: I searched [existing issues](https://github.com/james-6-23/codex2api/issues?q=is%3Aissue) and didn't find a duplicate
+        - label: I searched [existing issues](https://github.com/Ember1012/sub2api/issues?q=is%3Aissue) and didn't find a duplicate
           required: true
         - label: I redacted tokens, API keys, passwords, and other secrets from logs/configs
           required: true

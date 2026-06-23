@@ -13,7 +13,7 @@ body:
     attributes:
       label: Before I submit
       options:
-        - label: I searched [existing issues](https://github.com/james-6-23/codex2api/issues?q=is%3Aissue) and didn't see a similar idea
+        - label: I searched [existing issues](https://github.com/Ember1012/sub2api/issues?q=is%3Aissue) and didn't see a similar idea
           required: true
 
   - type: textarea

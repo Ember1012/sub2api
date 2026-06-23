@@ -27,9 +27,9 @@
 1. **Fork 并克隆仓库**
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/codex2api.git
+git clone https://github.com/Ember1012/sub2api.git
 cd codex2api
-git remote add upstream https://github.com/james-6-23/codex2api.git
+git remote add upstream https://github.com/Ember1012/sub2api.git
 ```
 
 2. **安装后端依赖**
@@ -395,8 +395,8 @@ git push origin v1.0.0
 
 ## 获取帮助
 
-- **GitHub Issues**: [提交问题](https://github.com/james-6-23/codex2api/issues)
-- **Discussions**: [参与讨论](https://github.com/james-6-23/codex2api/discussions)
+- **GitHub Issues**: [提交问题](https://github.com/Ember1012/sub2api/issues)
+- **Discussions**: [参与讨论](https://github.com/Ember1012/sub2api/discussions)
 
 ---
 

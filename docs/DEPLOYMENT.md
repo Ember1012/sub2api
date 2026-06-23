@@ -31,7 +31,7 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/james-6-23/codex2api.git
+git clone https://github.com/Ember1012/sub2api.git
 cd codex2api
 
 # 配置环境

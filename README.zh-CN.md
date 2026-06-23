@@ -127,7 +127,7 @@ bash <(curl -sSL https://raw.githubusercontent.com/james-6-23/codex2api/main/dep
 **场景 2：已经 `git clone` 到本地**
 
 ```bash
-git clone https://github.com/james-6-23/codex2api.git
+git clone https://github.com/Ember1012/sub2api.git
 cd codex2api
 bash deploy.sh
 ```
@@ -145,7 +145,7 @@ bash deploy.sh
 
 | 变量 | 默认 | 说明 |
 | --- | --- | --- |
-| `CODEX2API_REPO_URL` | `https://github.com/james-6-23/codex2api.git` | 克隆使用的仓库地址 |
+| `CODEX2API_REPO_URL` | `https://github.com/Ember1012/sub2api.git` | 克隆使用的仓库地址 |
 | `CODEX2API_REPO_BRANCH` | `main` | 克隆使用的分支 |
 | `CODEX2API_DIR_NAME` | `codex2api` | 克隆到本地的目录名 |
 | `CODEX2API_SKIP_GIT_PULL` | 空 | 设为 `1` 或 `true` 时跳过部署前自动拉取最新代码 |
@@ -165,7 +165,7 @@ bash deploy.sh
 标准镜像版：
 
 ```bash
-git clone https://github.com/james-6-23/codex2api.git
+git clone https://github.com/Ember1012/sub2api.git
 cd codex2api
 cp .env.example .env
 docker compose pull
